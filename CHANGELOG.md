@@ -2,6 +2,13 @@
 
 Les fichiers de chaque version sont sur la page [Releases](https://github.com/guerinbruno1-wq/suivi-recharges-ve/releases). Utilisez de préférence la **dernière version**.
 
+## 1.2.19 — version affichée et retrait des pneus
+- La **version de l’application** est affichée en bas de l’écran Réglages (Android et Windows).
+- L’onglet Voiture n’affiche plus la pression des pneus (données trop souvent indisponibles ou peu fiables selon les voitures). Les autres informations restent inchangées.
+
+## 1.2.17 — retrait de la pression des pneus (non publiée)
+- L’onglet Voiture n’affiche plus la pression des pneus (données trop souvent indisponibles ou peu fiables selon les voitures). Les autres informations (charge, autonomie, position, verrouillage, climatisation, alertes) restent inchangées.
+
 ## 1.2.16 — accès au verrouillage
 - Onglet Voiture : un bouton **« Verrouiller / déverrouiller »** ouvre l’application officielle du constructeur (Bluelink, Kia Connect, Genesis). Le verrouillage à distance y est sûr et toujours à jour ; l’accès officiel utilisé par l’application reste en lecture seule.
 
