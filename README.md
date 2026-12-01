@@ -39,6 +39,7 @@ Application gratuite pour <b>Android</b> et <b>Windows 11</b>, en français, san
 | 🚗 **Voiture connectée** | Hyundai, Kia, Genesis : kilométrage et % de batterie lus depuis la voiture, et un écran « Voiture » comme Bluelink : charge, autonomie, position, verrouillage, clim, alertes (accès officiel EU Data Act, lecture seule). |
 | 📊 **Statistiques** | Coût, kWh, km et consommation, mois par mois **et par année**, en graphiques et tableaux. **Économies par rapport à une voiture thermique**. |
 | 🚙 **Plusieurs véhicules** | Chaque voiture a ses recharges, sa capacité de batterie, sa photo et ses statistiques. |
+| 📲 **Widget Android** | Le coût, l’énergie et les km du mois en cours sur l’écran d’accueil. |
 | 🔄 **Téléphone ↔ PC** | Synchronisation automatique par un fichier dans votre cloud (kDrive, OneDrive…). Export / import CSV compatible Excel. |
 
 ## 📸 Aperçu
