@@ -2,6 +2,10 @@
 
 Les fichiers de chaque version sont sur la page [Releases](https://github.com/guerinbruno1-wq/suivi-recharges-ve/releases). Utilisez de préférence la **dernière version**.
 
+## 1.2.20 — économies et bilan annuel
+- **Économies par rapport à une voiture thermique** : indiquez dans Réglages le prix du carburant et la consommation d’un modèle comparable ; les Statistiques affichent alors combien vous économisez.
+- **Bilan par année** : un tableau récapitule chaque année (km, coût, énergie ou économie, consommation).
+
 ## 1.2.19 — version affichée et retrait des pneus
 - La **version de l’application** est affichée en bas de l’écran Réglages (Android et Windows).
 - L’onglet Voiture n’affiche plus la pression des pneus (données trop souvent indisponibles ou peu fiables selon les voitures). Les autres informations restent inchangées.

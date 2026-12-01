@@ -150,6 +150,8 @@ Sans borne connectée, le coût est estimé à partir des % de batterie, de la c
 - **Graphiques mensuels** : coût (heures creuses, heures pleines, bornes rapides), kWh (maison, bornes), km parcourus, consommation aux 100 km.
 - **Touchez une barre** pour le détail du mois ; choisissez la période (6, 12 ou 24 mois).
 - **Tableau mensuel** : km, kWh, coût et consommation.
+- **Bilan par année** : un tableau récapitule chaque année civile.
+- **Économies vs thermique** : renseignez dans Réglages → « Comparaison avec un véhicule thermique » le prix du carburant (€/L) et la consommation d’un modèle comparable (L/100 km) ; une carte affiche alors vos économies sur la période.
 
 La consommation est calculée entre deux recharges : (% de fin de la précédente − % de départ) × capacité ÷ km parcourus.
 
