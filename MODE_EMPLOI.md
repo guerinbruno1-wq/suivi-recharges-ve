@@ -161,6 +161,7 @@ La consommation est calculée entre deux recharges : (% de fin de la précédent
 
 - **Plusieurs véhicules** : touchez le **nom du véhicule** en haut de l’écran pour en changer ou en ajouter un. Chacun a ses recharges, sa capacité et ses statistiques. Gestion complète dans Réglages → Véhicules.
 - **Votre photo** : sur l’écran Recharges, l’icône **appareil photo** du bandeau remplace l’illustration par la photo de votre voiture.
+- **Frais annexes** : l’onglet **Frais** suit vos dépenses hors recharges (assurance, entretien, pneus, péages, parking, abonnement…), par véhicule, avec leur total. Elles sont suivies à part et n’entrent pas dans les coûts de recharge des Statistiques.
 
 ### 🔄 Synchroniser le téléphone et le PC automatiquement
 

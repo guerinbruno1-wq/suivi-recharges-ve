@@ -2,6 +2,9 @@
 
 Les fichiers de chaque version sont sur la page [Releases](https://github.com/guerinbruno1-wq/suivi-recharges-ve/releases). Utilisez de préférence la **dernière version**.
 
+## 1.2.22 — frais annexes
+- Nouvel onglet **Frais** : suivez vos dépenses hors recharges (assurance, entretien, pneus, péages, parking, abonnement borne, carte grise…), par véhicule, avec leur total et le total de l’année. Suivies à part, elles n’entrent pas dans les coûts de recharge des Statistiques. Synchronisées entre téléphone et PC.
+
 ## 1.2.21 — widget Android
 - **Widget d’écran d’accueil** (Android) : coût du mois en cours, énergie et kilomètres du véhicule sélectionné. Un appui ouvre l’application.
 
