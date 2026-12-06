@@ -2,6 +2,9 @@
 
 Les fichiers de chaque version sont sur la page [Releases](https://github.com/guerinbruno1-wq/suivi-recharges-ve/releases). Utilisez de préférence la **dernière version**.
 
+## 1.2.27 — factures : photo ou PDF
+- Dans l'onglet **Frais**, la pièce jointe d'une facture peut désormais être une **photo** (réduite, avec zoom) **ou un document PDF** (ouvert dans la visionneuse du système). Deux boutons « Photo » et « Document ». Une seule pièce par frais : en choisir une remplace l'autre. Synchronisée entre téléphone et PC.
+
 ## 1.2.26 — zoom sur les photos de factures
 - Dans l'onglet **Frais**, la photo de facture agrandie se **zoome** : pincer pour agrandir (jusqu'à ×5), déplacer du doigt, double-taper pour (dé)zoomer (Android). Sur Windows, le clic ouvre la photo dans la visionneuse, qui gère déjà le zoom.
 
