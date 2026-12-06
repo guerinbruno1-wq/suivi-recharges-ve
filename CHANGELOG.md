@@ -2,6 +2,9 @@
 
 Les fichiers de chaque version sont sur la page [Releases](https://github.com/guerinbruno1-wq/suivi-recharges-ve/releases). Utilisez de préférence la **dernière version**.
 
+## 1.2.24 — photos des factures synchronisées
+- Les **photos de factures** jointes aux frais sont maintenant **synchronisées** entre le téléphone et le PC (réduites automatiquement pour rester légères).
+
 ## 1.2.23 — photo des factures
 - Dans l'onglet **Frais**, on peut joindre une **photo de la facture** à chaque dépense (galerie sur Android, fichier sur Windows), l'agrandir et la supprimer. La photo reste sur l'appareil (non synchronisée).
 
