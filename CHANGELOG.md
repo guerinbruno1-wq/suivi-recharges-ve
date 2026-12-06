@@ -2,6 +2,9 @@
 
 Les fichiers de chaque version sont sur la page [Releases](https://github.com/guerinbruno1-wq/suivi-recharges-ve/releases). Utilisez de préférence la **dernière version**.
 
+## 1.2.26 — zoom sur les photos de factures
+- Dans l'onglet **Frais**, la photo de facture agrandie se **zoome** : pincer pour agrandir (jusqu'à ×5), déplacer du doigt, double-taper pour (dé)zoomer (Android). Sur Windows, le clic ouvre la photo dans la visionneuse, qui gère déjà le zoom.
+
 ## 1.2.25 — frais : contrôle technique
 - Nouvelle catégorie **Contrôle technique** dans l'onglet **Frais**.
 - À partir de cette version, les fichiers téléchargés portent le **numéro de version** dans leur nom (par ex. `SuiviRechargesVE-Android-1.2.25.apk`).
