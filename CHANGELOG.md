@@ -2,6 +2,9 @@
 
 Les fichiers de chaque version sont sur la page [Releases](https://github.com/guerinbruno1-wq/suivi-recharges-ve/releases). Utilisez de préférence la **dernière version**.
 
+## 1.2.23 — photo des factures
+- Dans l'onglet **Frais**, on peut joindre une **photo de la facture** à chaque dépense (galerie sur Android, fichier sur Windows), l'agrandir et la supprimer. La photo reste sur l'appareil (non synchronisée).
+
 ## 1.2.22 — frais annexes
 - Nouvel onglet **Frais** : suivez vos dépenses hors recharges (assurance, entretien, pneus, péages, parking, abonnement borne, carte grise…), par véhicule, avec leur total et le total de l’année. Suivies à part, elles n’entrent pas dans les coûts de recharge des Statistiques. Synchronisées entre téléphone et PC.
 
