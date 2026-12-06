@@ -44,19 +44,32 @@ jobs:
             echo "::group::Publication de la version $v"
             rm -rf dl && mkdir dl
             GH_TOKEN="$SOURCE_TOKEN" gh release download "$t" --repo "$SOURCE" --dir dl --pattern "*.apk" --pattern "*.msi"
+            # Deux copies par fichier : un nom fixe (liens « Télécharger » toujours valides)
+            # et un nom portant la version (on sait quelle version on a téléchargée).
             fichiers=()
-            for f in dl/*.apk; do [ -e "$f" ] && cp "$f" SuiviRechargesVE-Android.apk && fichiers+=(SuiviRechargesVE-Android.apk); done
-            for f in dl/*.msi; do [ -e "$f" ] && cp "$f" SuiviRechargesVE-Windows.msi && fichiers+=(SuiviRechargesVE-Windows.msi); done
-            fichiers+=(Mode-emploi-Suivi-Recharges-VE.pdf)
+            for f in dl/*.apk; do
+              [ -e "$f" ] || continue
+              cp "$f" SuiviRechargesVE-Android.apk
+              cp "$f" "SuiviRechargesVE-Android-$v.apk"
+              fichiers+=(SuiviRechargesVE-Android.apk "SuiviRechargesVE-Android-$v.apk")
+            done
+            for f in dl/*.msi; do
+              [ -e "$f" ] || continue
+              cp "$f" SuiviRechargesVE-Windows.msi
+              cp "$f" "SuiviRechargesVE-Windows-$v.msi"
+              fichiers+=(SuiviRechargesVE-Windows.msi "SuiviRechargesVE-Windows-$v.msi")
+            done
+            cp Mode-emploi-Suivi-Recharges-VE.pdf "Mode-emploi-Suivi-Recharges-VE-$v.pdf"
+            fichiers+=(Mode-emploi-Suivi-Recharges-VE.pdf "Mode-emploi-Suivi-Recharges-VE-$v.pdf")
             {
               awk -v v="$v" '$0 ~ "^## "v"( |$)" {f=1; next} /^## / {f=0} f' CHANGELOG.md
               echo
-              echo "**Installation**"
-              echo "- Android : \`SuiviRechargesVE-Android.apk\` (s'installe par-dessus la version précédente)"
-              if [ -e SuiviRechargesVE-Windows.msi ]; then echo "- Windows 11 : \`SuiviRechargesVE-Windows.msi\` (remplace la version précédente, données conservées)"; fi
-              echo "- Mode d'emploi : \`Mode-emploi-Suivi-Recharges-VE.pdf\`"
+              echo "**Installation** (fichiers avec le numéro de version)"
+              echo "- Android : \`SuiviRechargesVE-Android-$v.apk\` (s'installe par-dessus la version précédente)"
+              if [ -e SuiviRechargesVE-Windows.msi ]; then echo "- Windows 11 : \`SuiviRechargesVE-Windows-$v.msi\` (remplace la version précédente, données conservées)"; fi
+              echo "- Mode d'emploi : \`Mode-emploi-Suivi-Recharges-VE-$v.pdf\`"
             } > notes.md
             gh release create "$t" "${fichiers[@]}" --title "Version $v" --notes-file notes.md --target main
-            rm -f SuiviRechargesVE-Android.apk SuiviRechargesVE-Windows.msi
+            rm -f SuiviRechargesVE-Android.apk SuiviRechargesVE-Windows.msi "SuiviRechargesVE-Android-$v.apk" "SuiviRechargesVE-Windows-$v.msi" "Mode-emploi-Suivi-Recharges-VE-$v.pdf"
             echo "::endgroup::"
           done
