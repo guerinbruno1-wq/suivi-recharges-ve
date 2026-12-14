@@ -151,7 +151,9 @@ Sans borne connectée, le coût est estimé à partir des % de batterie, de la c
 - **Touchez une barre** pour le détail du mois ; choisissez la période (6, 12 ou 24 mois).
 - **Tableau mensuel** : km, kWh, coût et consommation.
 - **Bilan par année** : un tableau récapitule chaque année civile.
-- **Économies vs thermique** : renseignez dans Réglages → « Comparaison avec un véhicule thermique » le prix du carburant (€/L) et la consommation d’un modèle comparable (L/100 km) ; une carte affiche alors vos économies sur la période.
+- **Économies vs thermique** : renseignez dans Réglages → « Comparaison avec un véhicule thermique » la consommation d’un modèle comparable (L/100 km) et le prix du carburant ; une carte affiche alors vos économies sur la période. Pour le prix, deux choix :
+  - **Prix en temps réel** : choisissez le carburant (SP95-E10, SP95, SP98, Gazole, E85, GPLc) et, si vous le souhaitez, votre département (vide = moyenne France). L’application relit la moyenne des prix affichés par les stations-service (flux officiel prix-carburants.gouv.fr) à l’ouverture puis toutes les 30 minutes ; bouton **Actualiser** pour forcer. Internet est nécessaire.
+  - **Saisi à la main** : indiquez vous-même le prix (€/L).
 
 La consommation est calculée entre deux recharges : (% de fin de la précédente − % de départ) × capacité ÷ km parcourus.
 

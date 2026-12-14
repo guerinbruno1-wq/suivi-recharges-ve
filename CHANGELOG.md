@@ -2,6 +2,10 @@
 
 Les fichiers de chaque version sont sur la page [Releases](https://github.com/guerinbruno1-wq/suivi-recharges-ve/releases). Utilisez de préférence la **dernière version**.
 
+## 1.2.28 — prix du carburant en temps réel
+- **Économies vs thermique** : le prix du carburant peut maintenant se **mettre à jour tout seul**. Dans Réglages → « Comparaison avec un véhicule thermique », choisissez **Prix en temps réel** et le carburant (SP95-E10, SP95, SP98, Gazole, E85, GPLc) : l’application prend la moyenne des prix affichés par les stations-service (flux officiel prix-carburants.gouv.fr), pour toute la France ou pour votre département.
+- Prix relu à l’ouverture puis toutes les 30 minutes, bouton **Actualiser** pour le relire tout de suite. La carte des Statistiques indique le prix utilisé et l’heure du relevé. La saisie à la main reste possible.
+
 ## 1.2.27 — factures : photo ou PDF
 - Dans l'onglet **Frais**, la pièce jointe d'une facture peut désormais être une **photo** (réduite, avec zoom) **ou un document PDF** (ouvert dans la visionneuse du système). Deux boutons « Photo » et « Document ». Une seule pièce par frais : en choisir une remplace l'autre. Synchronisée entre téléphone et PC.
 
