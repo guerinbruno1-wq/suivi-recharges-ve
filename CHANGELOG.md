@@ -2,6 +2,10 @@
 
 Les fichiers de chaque version sont sur la page [Releases](https://github.com/guerinbruno1-wq/suivi-recharges-ve/releases). Utilisez de préférence la **dernière version**.
 
+## 1.2.29 — lieu de recharge choisi automatiquement
+- **Maison ou borne rapide, sans y penser** : avec la voiture connectée, enregistrez une fois la position de votre domicile (Réglages → « Domicile », voiture garée à la maison). Ensuite, chaque **nouvelle recharge** lit la voiture d’office (kilométrage, % de batterie et position) et choisit le lieu : **Maison** avec le tarif « Auto » (heures creuses / pleines selon l’heure) quand la voiture est près du domicile, **Borne rapide** quand elle est plus loin ou annonce une charge rapide.
+- La raison du choix est affichée et il reste modifiable. Rayon du domicile réglable (150 m par défaut). La position du domicile est synchronisée entre téléphone et PC.
+
 ## 1.2.28 — prix du carburant en temps réel
 - **Économies vs thermique** : le prix du carburant peut maintenant se **mettre à jour tout seul**. Dans Réglages → « Comparaison avec un véhicule thermique », choisissez **Prix en temps réel** et le carburant (SP95-E10, SP95, SP98, Gazole, E85, GPLc) : l’application prend la moyenne des prix affichés par les stations-service (flux officiel prix-carburants.gouv.fr), pour toute la France ou pour votre département.
 - Prix relu à l’ouverture puis toutes les 30 minutes, bouton **Actualiser** pour le relire tout de suite. La carte des Statistiques indique le prix utilisé et l’heure du relevé. La saisie à la main reste possible.

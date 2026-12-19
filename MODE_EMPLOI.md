@@ -82,6 +82,15 @@ Une fois la voiture connectée, l’onglet **Voiture** affiche ce qu’elle tran
 - **climatisation**, température extérieure et **voyants d’alerte**.
 - **verrouiller / déverrouiller** : le bouton ouvre l’application officielle du constructeur (Bluelink, Kia Connect, Genesis), où la commande à distance est sûre et toujours à jour. L’accès officiel utilisé par l’application ne permet, lui, que la lecture.
 
+### 🏠 Choix automatique Maison / Borne rapide
+Voiture **garée à la maison** : **Réglages → Domicile → « La voiture est à la maison : enregistrer sa position »** (une seule fois ; position partagée entre téléphone et PC). Rayon réglable, 150 m par défaut.
+
+Ensuite, à chaque **« Nouvelle recharge »**, l’application lit la voiture d’elle-même et choisit :
+- **Maison**, tarif **« Auto »** (heures creuses / pleines selon l’heure), si la voiture est dans le rayon du domicile ;
+- **Borne rapide** si elle est plus loin, ou si elle annonce une charge rapide.
+
+La raison s’affiche sous le choix (« voiture à 40 m du domicile »), qui reste modifiable. Sans position récente (moins de 6 h) ou sans domicile enregistré, rien n’est changé.
+
 Touchez ⟳ pour actualiser. C’est une **lecture seule** : l’accès officiel ne permet pas de verrouiller, lancer la climatisation ou démarrer une charge à distance ; pour cela, gardez l’application du constructeur.
 
 ---
@@ -117,8 +126,8 @@ Résultat attendu : **« Borne trouvée : Green’UP HOME »** suivi de ses vale
 <img src="images/ecran-nouvelle-recharge.png" alt="Écran Nouvelle recharge" width="60%">
 
 ### Au branchement (30 secondes)
-1. **« Nouvelle recharge »**, lieu **« Maison »**, tarif EDF **« Auto »** (répartition automatique heures creuses / pleines ; « Creuses » ou « Pleines » forcent un seul tarif).
-2. **« Lire la voiture (km et % de départ) »** remplit le kilométrage et le % de départ. Sans voiture connectée, tapez-les au clavier.
+1. **« Nouvelle recharge »**, lieu **« Maison »** (choisi tout seul si le domicile est enregistré, voir § 3), tarif EDF **« Auto »** (répartition automatique heures creuses / pleines ; « Creuses » ou « Pleines » forcent un seul tarif).
+2. Avec la voiture connectée, l’application la lit dès l’ouverture ; **« Lire la voiture (km, % de départ et lieu) »** relit si besoin et remplit le kilométrage et le % de départ. Sans voiture connectée, tapez-les au clavier.
 3. **« Démarrer la recharge »** : elle s’affiche « en cours » en haut de la liste.
 
 ### Le lendemain (4 gestes)
